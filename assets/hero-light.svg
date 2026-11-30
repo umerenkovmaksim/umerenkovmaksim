@@ -54,17 +54,17 @@
 
     <path d="M15 41.5 H21.5 M19 38.8 L22 41.5 L19 44.2" fill="none" stroke="#0f766e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
     <text x="28" y="45" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">
-      <tspan fill="#0284c7">api </tspan><tspan fill="#57606a">git:(</tspan><tspan fill="#cf222e">main</tspan><tspan fill="#57606a">)</tspan><tspan fill="#1f2328"> curl -s localhost:8000/health</tspan>
+      <tspan fill="#0284c7">brain </tspan><tspan fill="#57606a">git:(</tspan><tspan fill="#cf222e">main</tspan><tspan fill="#57606a">)</tspan><tspan fill="#1f2328"> curl -s localhost/sanity</tspan>
     </text>
 
     <text x="15" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">
-      <tspan fill="#6e7781">{</tspan><tspan fill="#0f766e">"status"</tspan><tspan fill="#6e7781">: </tspan><tspan fill="#1f2328">"ok"</tspan><tspan fill="#6e7781">}</tspan>
+      <tspan fill="#6e7781">{</tspan><tspan fill="#0f766e">"status"</tspan><tspan fill="#6e7781">: </tspan><tspan fill="#1f2328">"ok (for now)"</tspan><tspan fill="#6e7781">}</tspan>
     </text>
 
     <path d="M15 79.5 H21.5 M19 76.8 L22 79.5 L19 82.2" fill="none" stroke="#0f766e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
     <text x="28" y="83" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">
-      <tspan fill="#0284c7">api </tspan><tspan fill="#57606a">git:(</tspan><tspan fill="#cf222e">main</tspan><tspan fill="#57606a">)</tspan>
+      <tspan fill="#0284c7">brain </tspan><tspan fill="#57606a">git:(</tspan><tspan fill="#cf222e">main</tspan><tspan fill="#57606a">)</tspan>
     </text>
-    <rect x="122" y="73.5" width="6" height="11.5" rx="1" fill="#0f766e" opacity="0.75"/>
+    <rect x="135" y="73.5" width="6" height="11.5" rx="1" fill="#0f766e" opacity="0.75"/>
   </g>
 </svg>
