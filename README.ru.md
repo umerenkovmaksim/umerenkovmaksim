@@ -12,14 +12,20 @@
 
 <p>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/python.svg"><source media="(prefers-color-scheme: light)" srcset="assets/stack/light/python.svg"><img src="assets/stack/python.svg" alt="Python"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/go.svg"><source media="(prefers-color-scheme: light)" srcset="assets/stack/light/go.svg"><img src="assets/stack/go.svg" alt="Go"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/fastapi.svg"><source media="(prefers-color-scheme: light)" srcset="assets/stack/light/fastapi.svg"><img src="assets/stack/fastapi.svg" alt="FastAPI"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/django.svg"><source media="(prefers-color-scheme: light)" srcset="assets/stack/light/django.svg"><img src="assets/stack/django.svg" alt="Django"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/litestar.svg"><source media="(prefers-color-scheme: light)" srcset="assets/stack/light/litestar.svg"><img src="assets/stack/litestar.svg" alt="Litestar"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/sqlalchemy.svg"><source media="(prefers-color-scheme: light)" srcset="assets/stack/light/sqlalchemy.svg"><img src="assets/stack/sqlalchemy.svg" alt="SQLAlchemy"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/postgresql.svg"><source media="(prefers-color-scheme: light)" srcset="assets/stack/light/postgresql.svg"><img src="assets/stack/postgresql.svg" alt="PostgreSQL"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/sqlite.svg"><source media="(prefers-color-scheme: light)" srcset="assets/stack/light/sqlite.svg"><img src="assets/stack/sqlite.svg" alt="SQLite"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/clickhouse.svg"><source media="(prefers-color-scheme: light)" srcset="assets/stack/light/clickhouse.svg"><img src="assets/stack/clickhouse.svg" alt="ClickHouse"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/nebulagraph.svg"><source media="(prefers-color-scheme: light)" srcset="assets/stack/light/nebulagraph.svg"><img src="assets/stack/nebulagraph.svg" alt="NebulaGraph"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/kafka.svg"><source media="(prefers-color-scheme: light)" srcset="assets/stack/light/kafka.svg"><img src="assets/stack/kafka.svg" alt="Kafka"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/celery.svg"><source media="(prefers-color-scheme: light)" srcset="assets/stack/light/celery.svg"><img src="assets/stack/celery.svg" alt="Celery"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/docker.svg"><source media="(prefers-color-scheme: light)" srcset="assets/stack/light/docker.svg"><img src="assets/stack/docker.svg" alt="Docker"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/mcp.svg"><source media="(prefers-color-scheme: light)" srcset="assets/stack/light/mcp.svg"><img src="assets/stack/mcp.svg" alt="MCP"></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/pytest.svg"><source media="(prefers-color-scheme: light)" srcset="assets/stack/light/pytest.svg"><img src="assets/stack/pytest.svg" alt="Pytest"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/go.svg"><source media="(prefers-color-scheme: light)" srcset="assets/stack/light/go.svg"><img src="assets/stack/go.svg" alt="Go"></picture>
 </p>
 
 ## Избранные проекты
