@@ -1,16 +1,26 @@
-## Hi there 👋
+**English** · [Русский](README.ru.md)
 
-<!--
-**umerenkovmaksim/umerenkovmaksim** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Maksim Umerenkov
 
-Here are some ideas to get you started:
+Backend developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![Python](assets/stack/python.svg) ![FastAPI](assets/stack/fastapi.svg) ![SQLite](assets/stack/sqlite.svg) ![Docker](assets/stack/docker.svg)
+
+## Selected projects
+
+**[Inbox Hub](https://github.com/umerenkovmaksim/inbox-hub)**
+
+Collects messages and attachments in one place so AI assistants can retrieve updates over HTTP or MCP.
+
+**[Student App API](https://github.com/umerenkovmaksim/student-app-api)**
+
+A timetable API for looking up classes by filter and updating lesson schedules.
+
+## GitHub activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=umerenkovmaksim&amp;theme=github_dark">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=umerenkovmaksim&amp;theme=github" alt="Maksim’s GitHub statistics and contribution graph">
+</picture>
+
+[View activity on my profile](https://github.com/umerenkovmaksim?tab=overview#js-contribution-activity)
