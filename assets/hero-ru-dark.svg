@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="148" viewBox="0 0 840 148" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">Максим Умеренков</title>
+  <desc id="hero-desc">Заголовок профиля GitHub Максима Умеренкова: Async APIs, Self-hosted, MCP и AI Tooling</desc>
+  <defs>
+    <linearGradient id="bg-dark" x1="0" y1="0" x2="840" y2="148" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f1922"/>
+      <stop offset="100%" stop-color="#182733"/>
+    </linearGradient>
+    <pattern id="grid-dark" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#526877" opacity="0.22"/>
+    </pattern>
+    <clipPath id="clip-dark">
+      <rect x="0.5" y="0.5" width="839" height="147" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip-dark)">
+    <rect x="0.5" y="0.5" width="839" height="147" rx="12" fill="url(#bg-dark)"/>
+    <rect x="0" y="0" width="840" height="148" fill="url(#grid-dark)"/>
+    <circle cx="770" cy="24" r="92" fill="#9ed9d0" opacity="0.04"/>
+  </g>
+  <rect x="0.5" y="0.5" width="839" height="147" rx="12" fill="none" stroke="#364b5a"/>
+
+  <!-- Accent bar + Handle -->
+  <rect x="36" y="28" width="3" height="16" rx="1.5" fill="#9ed9d0"/>
+  <text x="47" y="40" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" fill="#9ed9d0">@umerenkovmaksim</text>
+
+  <!-- Name -->
+  <text x="36" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', DejaVu Sans, sans-serif" font-size="30" font-weight="700" fill="#f0f6fc">Максим Умеренков</text>
+
+  <!-- Focus Pills -->
+  <g transform="translate(36 98)">
+    <rect x="0.5" y="0.5" width="90" height="24" rx="6" fill="#13222d" stroke="#3e5566"/>
+    <circle cx="13" cy="12.5" r="2.5" fill="#9ed9d0"/>
+    <text x="22" y="16.5" font-family="DejaVu Sans, sans-serif" font-size="11.5" fill="#c9d6e0">Async APIs</text>
+
+    <rect x="98.5" y="0.5" width="90" height="24" rx="6" fill="#13222d" stroke="#3e5566"/>
+    <circle cx="111" cy="12.5" r="2.5" fill="#9ed9d0"/>
+    <text x="120" y="16.5" font-family="DejaVu Sans, sans-serif" font-size="11.5" fill="#c9d6e0">Self-hosted</text>
+
+    <rect x="196.5" y="0.5" width="132" height="24" rx="6" fill="#13222d" stroke="#3e5566"/>
+    <circle cx="209" cy="12.5" r="2.5" fill="#9ed9d0"/>
+    <text x="218" y="16.5" font-family="DejaVu Sans, sans-serif" font-size="11.5" fill="#c9d6e0">MCP &amp; AI Tooling</text>
+  </g>
+
+  <!-- Minimal Architectural Node Widget -->
+  <g transform="translate(534 26)">
+    <rect x="0.5" y="0.5" width="270" height="96" rx="10" fill="#111d27" stroke="#2c404f"/>
+    <circle cx="252" cy="18" r="6" fill="none" stroke="#9ed9d0" stroke-opacity="0.3"/>
+    <circle cx="252" cy="18" r="2.5" fill="#9ed9d0"/>
+
+    <!-- Connecting lines -->
+    <path d="M98 34 H158 M98 64 H158 M158 34 V64 M158 49 H182" fill="none" stroke="#526877" stroke-width="1.5" stroke-linecap="round"/>
+
+    <!-- Node 1: HTTP / API -->
+    <rect x="16" y="20" width="84" height="26" rx="6" fill="#182733" stroke="#526877"/>
+    <circle cx="27" cy="33" r="2.5" fill="#9ed9d0"/>
+    <text x="35" y="37" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#f0f6fc">HTTP/API</text>
+
+    <!-- Node 2: MCP -->
+    <rect x="16" y="52" width="84" height="26" rx="6" fill="#182733" stroke="#526877"/>
+    <circle cx="27" cy="65" r="2.5" fill="#9ed9d0"/>
+    <text x="35" y="69" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#f0f6fc">MCP Feed</text>
+
+    <!-- Node 3: SQL / DB -->
+    <rect x="182" y="36" width="72" height="26" rx="6" fill="#182733" stroke="#9ed9d0" stroke-opacity="0.6"/>
+    <circle cx="193" cy="49" r="2.5" fill="#9ed9d0"/>
+    <text x="201" y="53" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#9ed9d0">SQL/DB</text>
+  </g>
+</svg>

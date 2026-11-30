@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="72" height="28" viewBox="0 0 72 28" role="img">
+  <title>MCP</title>
+  <rect x=".5" y=".5" width="71" height="27" rx="7" fill="#eef4f6" stroke="#c2d3dc"/>
+  <path fill="none" stroke="#0f766e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" transform="translate(9 6) scale(.667)" d="M5 17a2 2 0 1 0 0-4 2 2 0 0 0 0 4Zm0-10a2 2 0 1 0 0-4 2 2 0 0 0 0 4Zm14 5a2 2 0 1 0 0-4 2 2 0 0 0 0 4ZM7 5h5a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H7m7-5h3"/>
+  <text x="32" y="18.5" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#1f2328">MCP</text>
+</svg>

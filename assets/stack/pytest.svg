@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="82" height="28" viewBox="0 0 82 28" role="img">
+  <title>Pytest</title>
+  <rect x=".5" y=".5" width="81" height="27" rx="7" fill="#182733" stroke="#526877"/>
+  <path fill="#9ed9d0" transform="translate(9 6) scale(.667)" d="M9 2h6v2h-1v4.2l5.2 8.7A3 3 0 0 1 16.62 21H7.38a3 3 0 0 1-2.58-4.1L10 8.2V4H9zm3 7.4L7.4 17.1a1 1 0 0 0 .86 1.5h7.48a1 1 0 0 0 .86-1.5L12 9.4Z"/>
+  <text x="32" y="18.5" font-family="DejaVu Sans, sans-serif" font-size="12" fill="#f0f6fc">Pytest</text>
+</svg>
