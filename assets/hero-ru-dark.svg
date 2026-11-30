@@ -43,28 +43,28 @@
     <text x="218" y="16.5" font-family="DejaVu Sans, sans-serif" font-size="11.5" fill="#c9d6e0">MCP &amp; AI Tooling</text>
   </g>
 
-  <!-- Minimal Architectural Node Widget -->
+  <!-- Oh My Zsh Terminal Widget -->
   <g transform="translate(534 26)">
-    <rect x="0.5" y="0.5" width="270" height="96" rx="10" fill="#111d27" stroke="#2c404f"/>
-    <circle cx="252" cy="18" r="6" fill="none" stroke="#9ed9d0" stroke-opacity="0.3"/>
-    <circle cx="252" cy="18" r="2.5" fill="#9ed9d0"/>
+    <rect x="0.5" y="0.5" width="269" height="95" rx="10" fill="#111d27" stroke="#2c404f"/>
+    <line x1="1" y1="24" x2="269" y2="24" stroke="#233544"/>
+    <circle cx="16" cy="12.5" r="3" fill="#9ed9d0" opacity="0.85"/>
+    <circle cx="27" cy="12.5" r="3" fill="#3e5566"/>
+    <circle cx="38" cy="12.5" r="3" fill="#3e5566"/>
+    <text x="254" y="16" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#6f8799">oh-my-zsh</text>
 
-    <!-- Connecting lines -->
-    <path d="M98 34 H158 M98 64 H158 M158 34 V64 M158 49 H182" fill="none" stroke="#526877" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M15 41.5 H21.5 M19 38.8 L22 41.5 L19 44.2" fill="none" stroke="#9ed9d0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="28" y="45" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8">
+      <tspan fill="#7dd3fc">api </tspan><tspan fill="#7f96a7">git:(</tspan><tspan fill="#f0887e">main</tspan><tspan fill="#7f96a7">)</tspan><tspan fill="#f0f6fc"> curl -s /health</tspan>
+    </text>
 
-    <!-- Node 1: HTTP / API -->
-    <rect x="16" y="20" width="84" height="26" rx="6" fill="#182733" stroke="#526877"/>
-    <circle cx="27" cy="33" r="2.5" fill="#9ed9d0"/>
-    <text x="35" y="37" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#f0f6fc">HTTP/API</text>
+    <text x="15" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8">
+      <tspan fill="#7f96a7">{</tspan><tspan fill="#9ed9d0">"status"</tspan><tspan fill="#7f96a7">: </tspan><tspan fill="#f0f6fc">"ok"</tspan><tspan fill="#7f96a7">}</tspan>
+    </text>
 
-    <!-- Node 2: MCP -->
-    <rect x="16" y="52" width="84" height="26" rx="6" fill="#182733" stroke="#526877"/>
-    <circle cx="27" cy="65" r="2.5" fill="#9ed9d0"/>
-    <text x="35" y="69" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#f0f6fc">MCP Feed</text>
-
-    <!-- Node 3: SQL / DB -->
-    <rect x="182" y="36" width="72" height="26" rx="6" fill="#182733" stroke="#9ed9d0" stroke-opacity="0.6"/>
-    <circle cx="193" cy="49" r="2.5" fill="#9ed9d0"/>
-    <text x="201" y="53" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#9ed9d0">SQL/DB</text>
+    <path d="M15 79.5 H21.5 M19 76.8 L22 79.5 L19 82.2" fill="none" stroke="#9ed9d0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="28" y="83" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8">
+      <tspan fill="#7dd3fc">api </tspan><tspan fill="#7f96a7">git:(</tspan><tspan fill="#f0887e">main</tspan><tspan fill="#7f96a7">)</tspan>
+    </text>
+    <rect x="128" y="73.5" width="6" height="11.5" rx="1" fill="#9ed9d0" opacity="0.8"/>
   </g>
 </svg>
